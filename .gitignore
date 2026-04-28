@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local artifacts (if any build outputs accidentally land here)
+node_modules/
+dist/
+build/
+
+# Local releases preview (manual sandbox; actual releases live in GitHub Releases)
+local-releases/
+*.dmg
+*.exe
+*.zip
