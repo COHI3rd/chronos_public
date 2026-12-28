@@ -8,6 +8,8 @@
 
 公式サイト: <https://www.cohistudio-lab.com/chronos>
 
+**お知らせ（2026-12-29）**: [利用規約](https://www.cohistudio-lab.com/chronos/terms.html)と[プライバシーポリシー](https://www.cohistudio-lab.com/chronos/privacy.html)を改定します。クラウドに、作品のほか、画像などのファイルも保存できるようになるため、その扱いを書き足しました。新しい規約は 2026 年 12 月 30 日から適用します。
+
 **お知らせ（2026-12-28）**: [プライバシーポリシー](https://www.cohistudio-lab.com/chronos/privacy.html)、[利用規約](https://www.cohistudio-lab.com/chronos/terms.html)、[特定商取引法に基づく表記](https://www.cohistudio-lab.com/chronos/tokushoho.html)を改定します。有料プランの料金、お支払い、解約の方法と、手続きの時やお問い合わせの時に受け取る情報について書き足しました。新しい規約は 2026 年 12 月 29 日から適用します。
 
 ---
