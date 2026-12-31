@@ -1,21 +1,113 @@
-MIT License
+Chro-NOS 使用許諾
 
 Copyright (c) 2026 COHI Studio
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+COHI Studio（以下「私」）が配布するアプリ「Chro-NOS」（以下「本アプリ」）は、
+次の条件で使えます。日本語の文が正式な条件です。後ろの英語は参考のための訳です。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. 使い方
+   本アプリは、個人でも会社でも、趣味でも仕事でも、無料で使えます。自分や
+   自分の会社で使うために、何台のパソコンに入れても、控えのための写しを
+   取ってもかまいません。クラウドなど、アカウントや料金が必要な機能には、
+   利用規約と、申し込みの時に示す条件も適用されます。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. 作品の権利
+   本アプリを使って描いた作品、保存した作品と、その履歴の権利は、すべて
+   利用者または元の権利者のものです。私に移ることはありません。作品を売る、
+   公開するなどの使い方に、私の許可は要りません。
+
+3. してはいけないこと
+   私の書面（電子メールを含む）による許可なく、次のことをしないでください。
+   (1) 本アプリを、ほかの人に配り直すこと。公式の配布ページを紹介することは
+       自由です
+   (2) 本アプリを売ること、貸すこと、ほかの商品に含めて配ること
+   (3) 本アプリを改変した物を配ること
+   (4) 本アプリからソースコードを取り出すために解析すること
+   (5) 「Chro-NOS」の名前やロゴを、私が作った物や認めた物だと誤解される形で
+       使うこと
+   この条は、著作権法などの法令で認められている行為を禁じるものではありません。
+
+4. ほかの人が作った部品
+   本アプリには、ほかの人が作った部品が入っています。部品には、それぞれの
+   ライセンスが適用されます。一覧は、アプリの設定で見られます。この使用許諾は、
+   部品のライセンスで認められている権利を制限しません。
+
+5. 1.0.0 より前のバージョン
+   1.0.0 より前に配布したバージョン（ベータ版を含む）には、これからも
+   MIT License が適用されます。この使用許諾が、さかのぼって適用されることは
+   ありません。
+
+6. 保証と責任
+   本アプリは、今ある状態のままで提供します。必ず動くこと、特定の目的に合うこと、
+   作品や履歴が失われないことは保証できません。大切な作品は、別の場所にも控えを
+   取ってください。損害が生じた時の私の責任の範囲は、利用規約と、消費者契約法
+   などの法令に従います。
+
+7. 違反した時と、準拠法
+   この条件に違反し、知らせを受けても直さない時は、本アプリを使う許可は終わり
+   ます。その場合も、作品の権利は変わりません。この使用許諾には、日本法が適用
+   されます。
+
+利用規約: https://www.cohistudio-lab.com/chronos/terms.html
+お問い合わせ: https://www.cohistudio-lab.com/contact
+
+
+------------------------------------------------------------------------
+English translation (for reference only; the Japanese text above governs)
+------------------------------------------------------------------------
+
+Chro-NOS License
+
+Copyright (c) 2026 COHI Studio
+
+The application "Chro-NOS" (the "App"), distributed by COHI Studio ("I", "me"),
+may be used under the following terms.
+
+1. Use
+   You may use the App free of charge, as an individual or a company, for
+   personal or commercial work. You may install it on any number of computers
+   for your own or your company's use, and make backup copies. Features that
+   need an account or payment, such as the cloud, are also subject to the Terms
+   of Service and the conditions shown when you sign up.
+
+2. Your work
+   All rights in the works you create or save with the App, and in their
+   history, belong to you or to the original rights holder. They are never
+   transferred to me. You do not need my permission to sell, publish, or
+   otherwise use your works.
+
+3. What you may not do
+   Without my written permission (including by email), you may not:
+   (1) redistribute the App to others (you are free to share a link to the
+       official download page);
+   (2) sell, rent, or lend the App, or distribute it as part of another product;
+   (3) distribute a modified version of the App;
+   (4) analyze the App in order to extract its source code; or
+   (5) use the Chro-NOS name or logo in a way that misleads people into
+       thinking that I made or approved something.
+   This section does not prohibit anything permitted by copyright law or other
+   applicable law.
+
+4. Third-party components
+   The App includes components made by others. Each is covered by its own
+   license, listed in the App's settings. Nothing in this license limits the
+   rights those licenses give you.
+
+5. Versions before 1.0.0
+   Versions distributed before 1.0.0, including beta versions, remain under the
+   MIT License. This license does not apply to them retroactively.
+
+6. Warranty and liability
+   The App is provided as is. I cannot guarantee that it will always work, that
+   it will suit a particular purpose, or that works and history will never be
+   lost. Please keep another backup of important work. The extent of my
+   liability for damage is governed by the Terms of Service and applicable law,
+   including the Consumer Contract Act of Japan.
+
+7. Termination and governing law
+   If you break these terms and do not correct it after being notified, your
+   permission to use the App ends. Your rights in your works are not affected.
+   This license is governed by the laws of Japan.
+
+Terms of Service: https://www.cohistudio-lab.com/chronos/terms.html (Japanese)
+Contact: https://www.cohistudio-lab.com/contact
