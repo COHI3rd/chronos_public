@@ -11,6 +11,10 @@
 
 [日本語](#日本語) ・ [English](#english)
 
+**お知らせ（2027-01-01）**: 2027 年 1 月 2 日から、作品をリンクで渡す機能と、客先に提出して返事をもらう機能を、ベータで先に使えるようにする予定です。Pro プランの機能です。同じ日から、利用規約とプライバシーポリシーを変えます。[新しい利用規約](https://www.cohistudio-lab.com/chronos/terms-2027-01-02.html)・[お知らせの全文](https://www.cohistudio-lab.com/chronos/changelog.html#notice-share-2027-01-01)
+
+**Notice (2027-01-01)**: From January 2, 2027 (planned), you can share works with a link, and submit them to clients and get replies in the beta. This is a Pro feature. The Terms of Service and Privacy Policy (both in Japanese) change on the same day. [New Terms of Service](https://www.cohistudio-lab.com/chronos/terms-2027-01-02.html) (Japanese only) ・ [Full notice](https://www.cohistudio-lab.com/chronos/changelog.html#notice-share-2027-01-01)
+
 **お知らせ（2027-01-01）**: 正式版 1.0.0 から、[ライセンス](https://www.cohistudio-lab.com/chronos/license-1.0.0.txt)が MIT License から Chro-NOS の使用許諾に変わります。2027 年 1 月 31 日からは、無料で戻せる範囲と[利用規約](https://www.cohistudio-lab.com/chronos/terms-2027-01-31.html)も変わります。これまでに配布したバージョンは、MIT License のままです。くわしくは[お知らせの全文](https://www.cohistudio-lab.com/chronos/changelog.html#notice-2027-01-01)をご覧ください。
 
 **Notice (2027-01-01)**: Starting with version 1.0.0, the [license](https://www.cohistudio-lab.com/chronos/license-1.0.0.txt) changes from the MIT License to the Chro-NOS License. The free restore range and the [Terms of Service](https://www.cohistudio-lab.com/chronos/terms-2027-01-31.html) (Japanese only) change on January 31, 2027. Versions released before 1.0.0 remain under the MIT License. See the [full notice](https://www.cohistudio-lab.com/chronos/changelog.html#notice-2027-01-01).
